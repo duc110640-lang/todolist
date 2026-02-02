@@ -1,38 +1,137 @@
-.App {
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+}
+
+.container {
+  width: 420px;
+  background: white;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.title {
   text-align: center;
+  color: red;
+  margin-bottom: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.top {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.top input {
+  flex: 1;
+  padding: 8px;
+}
+
+.top button {
+  padding: 8px 14px;
+  background: #1677ff;
   color: white;
+  border: none;
+  border-radius: 4px;
 }
 
-.App-link {
-  color: #61dafb;
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.filters button {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #ccc;
+  background: white;
+}
+
+.filters .active {
+  border: 2px solid green;
+}
+
+.todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #eee;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+.btn {
+  padding: 6px 10px;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Delete = đỏ */
+.delete {
+  background-color: #ff4d4f;
+}
+
+/* Update = xanh */
+.update {
+  background-color: #1677ff;
+}
+
+.delete:hover {
+  background-color: #d9363e;
+}
+
+.update:hover {
+  background-color: #0958d9;
+}
+
+.todo span {
+  cursor: pointer;
+}
+
+.todo.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.todo button {
+  margin-left: 5px;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dialog {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  border-radius: 8px;
+}
+
+.dialog input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.dialog input.error {
+  border: 2px solid red;
+}
+
+.dialog p {
+  color: red;
+  font-size: 13px;
+}
+
+.dialog button {
+  margin-right: 10px;
 }
